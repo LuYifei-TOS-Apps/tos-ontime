@@ -1,0 +1,31 @@
+{
+  "id": "ontime",
+  "recipe": "ontime-v1",
+  "version": "4.16.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-ontime#readme",
+  "official": "https://github.com/cpvalente/ontime",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "Ontime",
+      "auth": "Ontime contributors",
+      "descript": "Plan live-event rundowns and manage show timing and cues from a browser.",
+      "important": "Open port 19502 on a trusted event network.",
+      "release_note": "Initial TOS package for Ontime 4.16.0."
+    },
+    "zh-cn": {
+      "name": "Ontime",
+      "auth": "Ontime 贡献者",
+      "descript": "在浏览器中编排活动流程，管理演出计时和提示。",
+      "important": "请在可信活动网络访问 19502 端口。",
+      "release_note": "首次发布 Ontime 4.16.0 的 TOS 安装包。"
+    }
+  }
+}
